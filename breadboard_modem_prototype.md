@@ -16,3 +16,6 @@ Next steps: Check and compare the working circuit with my schematic in KiCad, up
 
 While the PCBs are on the way, I can now continue to write my "Kernel", mostly to include it in the modem config program as a primary test case and then make sure that I can set the network paramters and settings via that app... But since I can do that via a simple SD card now, it's less of a nightmare with cables strung up all over!
 
+![photo_2023-05-05_01-42-48](https://user-images.githubusercontent.com/24630074/236520578-e60da12b-ff05-4611-855f-14959b225196.jpg)
+
+![photo_2023-05-05_01-42-54](https://user-images.githubusercontent.com/24630074/236520517-7229e108-f817-4fce-974c-e773977e81bf.jpg)
