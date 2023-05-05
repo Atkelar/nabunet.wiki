@@ -4,6 +4,12 @@ First and foremost, the name "nabunet" is a working title and "slugline" for thi
 
 I'll be using the wiki to jot down some progress and documentation as I go along, mostly to keep a diary of sorts.
 
+## Documentation
+
+* The modem parts
+  * [Hardware](modem_hardware)
+  * [Operation overview](modem_overview)
+
 ## Chronology
 
 * In November 2022, Adrian showcased the Nabu on his YouTube channel and I ordered one the same day (probably even hour) that the video went live.
