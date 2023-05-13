@@ -19,3 +19,9 @@ While the PCBs are on the way, I can now continue to write my "Kernel", mostly t
 ![photo_2023-05-05_01-42-48](https://user-images.githubusercontent.com/24630074/236520578-e60da12b-ff05-4611-855f-14959b225196.jpg)
 
 ![photo_2023-05-05_01-42-54](https://user-images.githubusercontent.com/24630074/236520517-7229e108-f817-4fce-974c-e773977e81bf.jpg)
+
+## First PCB edition (version 1.5)
+
+With the PCB version of the hardware - despite having some teething issues - it's going to be much more comfortable to write/test software. Not having to pick individual wires out of the breadboard will help a bunch!
+
+![photo_2023-05-13_02-36-22](https://github.com/Atkelar/nabunet/assets/24630074/ec07ab04-fdb2-482c-b10f-924ecbe28599)
