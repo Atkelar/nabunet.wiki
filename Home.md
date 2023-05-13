@@ -19,3 +19,4 @@ I'll be using the wiki to jot down some progress and documentation as I go along
 * Mid to late April I managed to get my own code assembled and uloaded via an improvised "hard coded" modem substitute on an Arduino Mega
 * This is when I released my first video on the subject https://www.youtube.com/watch?v=UdMwGuGH9Og
 * Late April to early May I managed to cobble together a  [breadboard prototype](breadboard_modem_prototype) for the modem design
+* Mid May and the prototype (version 1.5) PCB arrived. Populated it and the programmer board, successully initialized firmware!
