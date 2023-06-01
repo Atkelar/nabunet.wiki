@@ -9,6 +9,7 @@ I'll be using the wiki to jot down some progress and documentation as I go along
 * The modem parts
   * [Hardware](modem_hardware)
   * [Operation overview](modem_overview)
+  * [Modem Protocol](modem_protocol)
 
 ## Chronology
 
