@@ -10,11 +10,11 @@ Higher protocol levels can add more checksums or featuers, but the low level pro
 
 ## initiator / receiver
 
-Either the Nabu PC or the Modem can send a packet at any time. The originator or the that message is the "initiator". Usually, messages require a confirmation message in return ("ACK" response) to facilitate broken connection detection. This is no hard requirement though, but provisioned in the lowest level already.
+Either the Nabu PC or the Modem can send a packet at any time. The originator or the that message is the "initiator". Usually, messages require a confirmation message in return ("ACK" response) to facilitate broken connection detection. This is no hard requirement though, but provisioned in the lowest level already; Note that most of the packets expect a specific direction to simplify the Z80 interrupt handler for the protocol! Async and parallel IO is not the best side of the Nabu PC.
 
 ## Packet format
 
-A single packet consists of a header byte up front and a checksum in the end. Both are bytes, i.e. 8 bits. The minimum packet length thus is 16 bits. To make room for payload data, a length byte can follow the header byte and indicate how many payload bytes (1-256) are following before the checksum. This way we can compute the checksum "on the go" and know up front how many bytes we have to receive.
+A single packet consists of a header byte up front and a checksum in the end. Both are bytes, i.e. 8 bits. The minimum packet length thus is 16 bits. To make room for payload data, a length byte can follow the header byte and indicate how many payload bytes (1-128((The number has been reduced to simplify the validation/loops inside the 8bit code))) are following before the checksum. This way we can compute the checksum "on the go" and know up front how many bytes we have to receive.
 
 ## timing / timeout
 
@@ -34,13 +34,24 @@ The checksum is a simple addition of all the bytes inside the message, subtracte
 
 The following protocol codes are defined
 
-  * 0x00 - Handshake Packets
-  * 0x01 - User Data Streams
+  * 0x00 - [Handshake Packets](protocol/handshake)
+  * 0x01 - User Data IO
+  * 0x02 - User Data Stream
   * 0x0E - Modem User Communication
-  * 0x0F - Modem Configuration Options (only available in servicing mode!)
+  * 0x0F - [Modem Configuration Options](protocol/config) (only available in servicing mode!)
 
 ## Binary format
 
-  * 0x0F - mask bits (0-3) for the packet code.
-  * 0x40 - bit set, if the packet is a reply to a previous packet, cleared if it is an initiated packet.
-  * 0x80 - bit set, if packet has a payload. Clear if the packet is only "code and checksum".
+### First (header) byte:
+* 0x0F - mask bits (0-3) for the packet code.
+* 0x40 - bit set, if the packet is a reply to a previous packet, cleared if it is an initiated packet.
+* 0x80 - bit set, if packet has a payload. Clear if the packet is only "code and checksum".
+
+### Payload format (if 0x80 is set in header)
+
+1. Length byte: contains the number of bytes, 1 to 128, no encoding.
+2. between 1 and 128 bytes payload. No encoding or escaping.
+
+### Checksum
+
+One byte with a filler checksum. The checksum is computed so that all bytes of the message (including the checksum byte) add up to 0xFF when 8-bit masked. i.e. if all bytes add up to 0x3FF, the checksum is valid. That means the checksum is actually (0xFF-(sum_of_previous_bytes & 0xFF))
