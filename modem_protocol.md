@@ -34,11 +34,11 @@ The checksum is a simple addition of all the bytes inside the message, subtracte
 
 The following protocol codes are defined
 
-  * 0x00 - [Handshake Packets](protocol/handshake)
+  * 0x00 - [Handshake Packets](modem_protocol_handshake)
   * 0x01 - User Data IO
   * 0x02 - User Data Stream
   * 0x0E - Modem User Communication
-  * 0x0F - [Modem Configuration Options](protocol/config) (only available in servicing mode!)
+  * 0x0F - [Modem Configuration Options](modem_protocol_config) (only available in servicing mode!)
 
 ## Binary format
 
