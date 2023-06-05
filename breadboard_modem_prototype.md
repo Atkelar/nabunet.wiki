@@ -25,3 +25,6 @@ While the PCBs are on the way, I can now continue to write my "Kernel", mostly t
 With the PCB version of the hardware - despite having some teething issues - it's going to be much more comfortable to write/test software. Not having to pick individual wires out of the breadboard will help a bunch!
 
 ![photo_2023-05-13_02-36-22](https://github.com/Atkelar/nabunet/assets/24630074/ec07ab04-fdb2-482c-b10f-924ecbe28599)
+
+## First Impressions of the configuratoin program
+![WiFiSample](https://github.com/Atkelar/nabunet/assets/24630074/deb187bb-4d42-4d38-bf71-c9c91e2418a8)
