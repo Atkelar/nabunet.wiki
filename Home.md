@@ -23,3 +23,8 @@ I'll be using the wiki to jot down some progress and documentation as I go along
 * Mid May and the prototype (version 1.5) PCB arrived. Populated it and the programmer board, successully initialized firmware!
 * End of May: First steps in proper code are made: keyboard and some screen code works in proposed "Kernel", config program load and update works in Firmware.
 * Early June: Got the modem protocol sorted out in a first version; It works for the configuration calls.
+* Mid July: The modem code got a major revision: separated out files and reworked some firmware code into C++ classes and most of all: the server is now running in a basic version, including the capability of hosting a boot image!
+
+# Notes
+
+  * [VDP](VDP_Notes)
